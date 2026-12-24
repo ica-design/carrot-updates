@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>CARROT</title>
+<item><title>CARROT 1.1</title><pubDate>Thu, 24 Dec 2026 08:07:21 -0300</pubDate>
+<sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>CARROT 1.1 · By Carrot 🥕</h3><ul><li>⏰ Despertador con radio </li><li>📺 TV con video en la pantalla </li><li>🌙 Modo noche del reloj </li><li>👨‍🚀 Astronauta que reacciona a la música </li><li>⏯️ Teclas: toque = 10 s, mantener = anterior/siguiente </li><li>⏸️ Play/pausa manda sobre lo que suena </li><li>📜 Letrero más ancho</li></ul>]]></description>
+<enclosure url="https://github.com/ica-design/carrot-updates/releases/download/v1.1/CARROT-1.1.dmg" type="application/octet-stream" sparkle:edSignature="YIgg3NNWrMf7mqMtd28mhanwFqb4VF+7N8IMNIgRLiXiFf4+Vt44ZVOQyHL0lMR84CraRcrLGWhg++c9jZj8Bw==" length="16048087"/></item>
 <item><title>CARROT 1.0</title><pubDate>Sat, 19 Dec 2026 22:25:25 -0300</pubDate>
 <sparkle:version>1</sparkle:version><sparkle:shortVersionString>1.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>CARROT 1.0 · By Carrot 🥕</h3><ul><li>📻 Radio chilena con programa en vivo </li><li>📺 TV: YouTube solo sonido </li><li>🎙️ Podcast: top 10 de Chile </li><li>👨‍🚀 Astronauta Casio NASA </li><li>⏰ Bip Casio cada hora</li></ul>]]></description>
 <enclosure url="https://github.com/ica-design/carrot-updates/releases/download/v1.0/CARROT-1.0.dmg" type="application/octet-stream" sparkle:edSignature="1GUlzBXfV0r+na6tnBxkahB/Z/+HSjUT6FXv4BWJtC9Hdo43y6L4l5+521Eyk0k5ZdakQky2FMgtDL7FPC7KDA==" length="18168999"/></item>
-
 </channel></rss>
