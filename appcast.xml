@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>CARROT</title>
+<item><title>CARROT 1.2</title><pubDate>Thu, 24 Dec 2026 13:36:04 -0300</pubDate>
+<sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>CARROT 1.2 · By Carrot 🥕</h3><ul><li>🔎 Búsqueda de YouTube sin repeticiones y con pestañas Favoritos, Recientes y En vivo </li><li>📺 Video a pantalla completa en todo CARROT, con controles que aparecen al pasar el mouse </li><li>🔊 Barrita de volumen en pantalla completa</li></ul>]]></description>
+<enclosure url="https://github.com/ica-design/carrot-updates/releases/download/v1.2/CARROT-1.2.dmg" type="application/octet-stream" sparkle:edSignature="oIIiT+7yEa2tsQFHtTZFgxa1pBYTx2R0aK6v6PH+7FI4v6A633d0a5pO+R1I6crxYhScwg7b7n1srzF1nTHWBA==" length="16838120"/></item>
 <item><title>CARROT 1.1</title><pubDate>Thu, 24 Dec 2026 08:07:21 -0300</pubDate>
 <sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
