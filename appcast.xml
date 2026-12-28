@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>CARROT</title>
+<item><title>CARROT 1.3</title><pubDate>Mon, 28 Dec 2026 13:24:31 -0300</pubDate>
+<sparkle:version>4</sparkle:version><sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>CARROT 1.3 · By Carrot 🥕</h3><ul><li>❤️ Menú Favoritos con todo lo tuyo y corazón en el video </li><li>🎙️ REC: notas de voz con micrófono a elección </li><li>🎵 Radio muestra la canción que suena </li><li>▶️ TV sigue sola con videos relacionados </li><li>🎛️ Selector de 6 por página que se ordena como el iPhone </li><li>⚙️ Config y clima rediseñados</li></ul>]]></description>
+<enclosure url="https://github.com/ica-design/carrot-updates/releases/download/v1.3/CARROT-1.3.dmg" type="application/octet-stream" sparkle:edSignature="xrRlvGayxGJn7r8wnWeF+pXLyS5lmWX3/ZVBEVm0+ogAvBMY/Lsd3N52M50YgAx9UwraUQTzr8WEmatGW3P+Dg==" length="16293632"/></item>
 <item><title>CARROT 1.2</title><pubDate>Thu, 24 Dec 2026 13:36:04 -0300</pubDate>
 <sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.2</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
